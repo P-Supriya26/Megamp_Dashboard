@@ -1,0 +1,11 @@
+WHAT I WOULD ADD WITH MORE TIME
+1. Connect the dashboard to the backend API (changes are currently lost on refresh).
+2. Login with role-based buttons.
+3. A form to raise a new claim, with warranty-period check by serial number.
+4. Claim detail view with history, remarks and inspection photos.
+5. Column sorting, pagination and CSV export.
+6. Automated tests for search, filter and status changes.
+
+AI TOOLS USED
+Claude (Anthropic) generated the first version of index.html, the backend
+proposal and these notes.
